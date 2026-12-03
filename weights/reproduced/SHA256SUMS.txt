@@ -1,0 +1,2 @@
+abc32f206f5a0e8f02e10d61cdb3c3e19bff7336c5a9a76a82cbc532d9b94469  weights/reproduced/lolv1_seed2027_iter_050000.pth
+d9af03ad72fc81d9f7263b27c17878005151e36422d8a321d72a84699d6fdbf0  weights/reproduced/lolv1_seed42_iter_075000.pth

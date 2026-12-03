@@ -1,0 +1,92 @@
+{
+  "classification": "new reproduction",
+  "selected_iteration": 75000,
+  "internal_val_psnr": 20.138553381492766,
+  "float": {
+    "images": 15,
+    "mean": {
+      "bin0_count": 55489.2,
+      "bin0_mse": 0.007909415959033448,
+      "bin1_count": 65918.33333333333,
+      "bin1_mse": 0.013174016101305398,
+      "bin2_count": 76252.06666666667,
+      "bin2_mse": 0.015922878918408486,
+      "bin3_count": 38955.2,
+      "bin3_mse": 0.015803545117437513,
+      "bin4_count": 3284.266666666667,
+      "bin4_mse": 0.01540007916090136,
+      "bin5_count": 100.93333333333334,
+      "bin5_mse": 0.044378298790871296,
+      "dark_flat_hf_mse": 8.876679733117488e-05,
+      "dark_flat_pixels": 110270.73333333334,
+      "delta_e00": 10.78978058497111,
+      "mae": 0.0943735631311093,
+      "mse": 0.013008061128846116,
+      "psnr": 20.049139571328517,
+      "ssim": 0.803717879420765
+    },
+    "parameter_key": "params",
+    "network_g": {
+      "type": "MultinexNanoPlus",
+      "in_ch": 3,
+      "out_ch": 3,
+      "base_channels": 5,
+      "width_mult": 1.0,
+      "use_depthwise": true,
+      "act": "ReLU",
+      "per_illum_proj": false,
+      "per_chroma_proj": false,
+      "use_illum_attn": true,
+      "use_chroma_attn": true,
+      "illum_mid": 1,
+      "chroma_mid": 1,
+      "reduction_ratio": 3,
+      "luma_head_act": null,
+      "chroma_head_act": null,
+      "retinex_residual": true,
+      "eps": 1e-09,
+      "illum_flags": {
+        "mean": false,
+        "rec709": true,
+        "vmax": true,
+        "lightness": true,
+        "ycgco": false,
+        "l2norm": true
+      },
+      "chroma_flags": {
+        "yuv_uv": false,
+        "ycbcr_cbcr": true,
+        "opponent": false,
+        "chroma_rg": true,
+        "hsv_s": true,
+        "litags": false
+      },
+      "target_params": null,
+      "prior_eps": 1e-06,
+      "prior_kernel": "rank2",
+      "stable_rg": true,
+      "stable_s": true,
+      "cross_mode": "l2c",
+      "fusion_mode": "hybrid",
+      "context_factor": 8
+    },
+    "metrics": "Clipped float RGB; SSIM reuses Enhancement/utils.py (11x11 Gaussian, sigma 1.5, RGB mean); no GT-mean correction. PSNR floor MSE=1e-12. Image-level metric means.",
+    "note": "Full-frame inference. No tile approximation or test-time augmentation."
+  },
+  "saved_png": {
+    "Input": {
+      "psnr": 7.7733279375877276,
+      "ssim": 0.19521202004366653,
+      "delta_e00": 37.07574246724447,
+      "lpips_alex": 0.5595849176247915
+    },
+    "PicoRet": {
+      "psnr": 20.048445609035465,
+      "ssim": 0.8031130345951818,
+      "delta_e00": 10.794814491271973,
+      "lpips_alex": 0.19696054210265476
+    },
+    "images": 15,
+    "lpips": "AlexNet, RGB mapped from [0,1] to [-1,1]; lower is better"
+  }
+}
